@@ -1,0 +1,2 @@
+# shashka
+shashka o'yini
